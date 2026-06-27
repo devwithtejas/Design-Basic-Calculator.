@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic calculator</title>
+
+    <style>
+        body{
+            background-color: pink;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        button{
+            background-color: black;
+            color: white;
+            padding: 20px;
+            border-radius: 30px ;
+            border: 2px solid red;
+            width:600px;
+        }
+        h1{
+            padding:40px;
+            margin:20px;
+        }
+    </style>
+    
+</head>
+<body>
+    <h1>||basic calculator||</h1>
+    <button onclick="calculate('+')">Addition</button>
+    <button onclick="calculate('-')">subtraction</button>
+    <button onclick="calculate('*')">multiplication</button>
+    <button onclick="calculate('/')">division</button>
+    <button onclick="calculate('%')">modulus</button>
+    <button onclick="calculate('**')">exponentiation</button>
+     
+    <script>
+        const calculate =(operation) => {
+
+        const num1 = Number(prompt("enter the first number:"));
+        const num2 = Number(prompt("enter the second number:"));
+
+        let result;
+        switch(operation) {
+            case '+':
+                result = num1 + num2;
+                break;
+             case '-':
+                result = num1 - num2;
+                break;
+             case '*':
+                result = num1 * num2;
+                break;   
+             case '/':
+                result = num1 / num2;
+                break; 
+             case '%':
+                result = num1 % num2;
+                break;
+             case '**':
+                result = num1 ** num2;
+                break;
+             default:
+            result = "Invalid Operator!";
+        }
+            alert("Result: " + result);
+        }
+        
+        
+        
+
+    </script>
+</body>
+</html>
